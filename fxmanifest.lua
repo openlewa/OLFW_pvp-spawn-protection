@@ -2,6 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 
 name 'pvp-spawn-protection'
+author 'openlewa'
 description 'Spawn and respawn protection for fast-paced PvP'
 version '1.0.0'
 
